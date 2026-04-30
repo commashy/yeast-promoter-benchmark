@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+.env
+.env.*
+
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated benchmark artifacts.
+data/
+embeddings/
+runs/
+
+# Model checkpoints and prediction artifacts can be large.
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.csv
+*.jsonl
+*.log
+
+# OS/editor noise.
+.DS_Store
+.vscode/
+.idea/
